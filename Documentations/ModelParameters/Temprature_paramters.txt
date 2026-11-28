@@ -1,0 +1,201 @@
+### OpenAI API: Different temperature values with real use cases
+
+In the OpenAI API, `temperature` controls the randomness of the model's response.
+
+* Low temperature (0–0.3): More focused, consistent and predictable responses.
+
+* Medium temperature (0.4–0.7): Balanced responses with some variation.
+
+* High temperature (0.8–1.0): More diverse, creative and less predictable responses.
+
+Think of temperature as a creativity control.
+
+For example, if you ask the same question multiple times:
+
+> "Write a welcome message for a new employee."
+
+At low temperature, the responses may be similar each time.
+
+At high temperature, the model may generate different styles, phrases and ideas.
+
+### 1\. Different temperature values and use cases
+
+| Temperature | Response behavior | OpenAI API use case |
+| ----------- | ---------------------- | ---------------------------------- |
+| 0.0 | Very focused | Invoice extraction, classification |
+| 0.2 | Consistent and precise | Customer support, RAG |
+| 0.4 | Slight variation | Technical explanations |
+| 0.7 | Balanced creativity | Chatbots, content writing |
+| 1.0 | More varied | General-purpose assistant |
+| 1.5 | Highly creative | Brainstorming, creative ideas |
+| 2.0 | Very high randomness | Experimental creative generation |
+
+OpenAI's API accepts temperature values from `0` to `2` where supported. Lower values make responses more focused; higher values make them more random. OpenAI API Reference
+
+These are practical guidelines, not strict rules.
+
+### 2\. Real-world examples
+
+Temperature 0.0–0.2
+
+### Use case 1: Resume data extraction
+
+Input: Resume PDF text
+
+Prompt:
+
+Extract the candidate's name, email, skills and years of experience. Return JSON only.
+
+Expected output:
+
+```json
+{
+  "name": "Rahul Sharma",
+  "skills": [".NET", "C#", "Angular"],
+  "experience": 8
+}
+```
+
+Why low temperature? You want consistent extraction, not creative answers.
+
+Temperature 0.2
+
+### Use case 2: RAG chatbot
+
+Example: Employee assistant using company documents
+
+Prompt:
+
+Based only on the retrieved company policy, explain the employee's leave balance.
+
+Retrieved context:
+
+Employee has 12 annual leave days remaining.
+
+Response:
+
+You currently have 12 annual leave days remaining.
+
+Why low temperature? You want grounded, focused answers. Temperature alone does not prevent hallucinations; retrieval quality and instructions matter too.
+
+Temperature 0.7
+
+### Use case 3: Customer support chatbot
+
+Prompt:
+
+A customer says their order is delayed. Respond politely and explain that the delivery is expected tomorrow.
+
+Possible response:
+
+We're sorry your order has been delayed. The good news is that it's expected to arrive tomorrow. Thank you for your patience!
+
+Why medium temperature? You want natural, friendly responses with some variation.
+
+Temperature 1.0
+
+### Use case 4: AI content generator
+
+Prompt:
+
+Write a LinkedIn post about how AI agents are changing software development.
+
+Possible response:
+
+AI agents are moving beyond simple chatbots. They're becoming software teammates that can analyze, plan, execute and collaborate.
+
+Why higher temperature? You want more varied wording and presentation.
+
+Temperature 1.5
+
+### Use case 5: Brainstorming AI projects
+
+Prompt:
+
+Suggest 10 innovative GenAI project ideas for .NET developers.
+
+Possible response:
+
+* AI-powered code migration assistant
+
+* Autonomous API testing agent
+
+* AI meeting-to-task automation
+
+* Intelligent production log analyzer
+
+Why high temperature? You want diverse ideas instead of repeatedly receiving similar suggestions.
+
+### 3\. C# OpenAI API example
+
+Using the OpenAI Responses API, the request can look like this:
+
+```csharp
+
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Text;
+using System.Text.Json;
+
+var client = new HttpClient();
+
+client.DefaultRequestHeaders.Authorization =
+    new AuthenticationHeaderValue(
+        "Bearer",
+        Environment.GetEnvironmentVariable("OPENAI_API_KEY"));
+
+var request = new
+{
+    model = "YOUR_SUPPORTED_MODEL",
+    input = "Suggest 5 creative AI project ideas for .NET developers.",
+    temperature = 1.2
+};
+
+var json = JsonSerializer.Serialize(request);
+
+var response = await client.PostAsync(
+    "https://api.openai.com/v1/responses",
+    new StringContent(json, Encoding.UTF8, "application/json"));
+
+response.EnsureSuccessStatusCode();
+
+var result = await response.Content.ReadAsStringAsync();
+
+Console.WriteLine(result);
+```
+
+Change only the temperature to experiment:
+
+```csharp
+temperature = 0.2 // Focused answer
+temperature = 0.7 // Balanced answer
+temperature = 1.2 // Creative answer
+```
+
+Use a model that supports the temperature parameter; model capabilities and parameter support can vary. See the [OpenAI Responses API reference](https://developers.openai.com/api/reference/resources/responses/methods/create?utm_source=chatgpt.com).
+
+### 4\. Important points to remember
+
+* Temperature does not control the intelligence of the model.
+
+* Temperature does not control the length of the response.
+
+* Temperature does not guarantee factual accuracy.
+
+* Temperature `0` does not guarantee identical responses across every request or model version.
+
+* OpenAI recommends changing either `temperature` or `top_p`, rather than tuning both together. OpenAI API Reference
+
+My recommendation for your .NET AI applications:
+
+| Application | Starting temperature |
+| ----------------------- | -------------------- |
+| RAG / document Q&A | 0.2 |
+| Resume screening | 0.1–0.2 |
+| Employee assistant | 0.2 |
+| Tool-calling agent | 0.2–0.4 |
+| Technical explanation | 0.4 |
+| GenAI content generator | 0.8 |
+| Brainstorming agent | 1.2 |
+
+For your employee assistant with tools such as `getSalary` and `getLeaveBalance`, start with a low temperature such as `0.2`. The tool's actual salary or leave balance must come from your application/database, not from the model's generated text
