@@ -1,0 +1,119 @@
+   
+   Models ->  Chapear model  -> summary generation, write a email 
+
+
+Simple Model only generate text or predict next token in sequence, 
+but Reasoning models not only generate text, but it thinks before
+generating text.
+
+Let’s understand with Examples
+Simple Model -
+
+Below are few simple models
+
+GPT‑3.5‑Turbo  - openai
+LLaMA 2 7B    - meta
+Phi‑2          - micorsoft
+GPT‑4‑Lite style models
+
+These are Optimizes for fast responses
+Not able to Plan based on Task.
+Fails where multi-step decision making required.
+
+User Prompt
+“can you write one email and send all last 5 leaves from all of emp those report me.
+
+Simple Models will execute like below
+
+It will Try to Email first and then will confuse with another task in prompt
+It will Email some data then Fetch order details and then Email 5-month data again, may send two emails
+This is problem with Simple Models and that’s why we need reasoning models for such complex tasks.
+
+Let’s Learn more
+User Prompt
+Do X, then based on X’s output decide whether to do Y or Z, and handle failures.”
+
+When we execute above task with Simple LLM Models we may get below
+
+Wrong execution order
+Miss earlier dependencies
+Focus on last instruction
+Real time Example
+
+Example
+“Second API call times out but backend is healthy. Why?”
+Simple Model will provide reasons like results like
+
+Server is down
+“Increase timeout”
+here fixes don’t solve root cause
+
+2. Example
+
+“Choose the correct RxJS operator to avoid timeouts and cancellation issues.”
+
+Simple Models Fails
+
+Recommend commonly seen APIs
+Don’t weigh trade‑offs
+And result provide like Wrong operator chosen
+
+Reasoning Models
+Below are few reasoning models
+
+GPT‑4 (full versions)
+Claude 3 Sonnet  -
+Gemini Advanced / Ultra
+LLaMA‑3‑70B
+We can see problems with Simple Models, Let’s see how reasoning model works
+
+User Prompt
+
+“Can you write email me my order details and please share last 5 month orders.
+
+Reasoning Model will work like below
+
+First, it will read complete sentence
+Will Create Plan like below
+Fetch Order details
+Fetch Last 5 month Order details
+Combine Both into one.
+Draft User professional Email
+Send Email.  - C# will do
+So here we can see Reasoning Models suitable when we need to work on Complex work.
+
+More Example
+
+“can you check logs and share detailed analysis why
+ error occurred; we got error yesterday at 7 pm”
+
+Now LLM will plan like below
+Read complete sentence
+Will see what to do — Read operation it is
+Will navigate Log files
+Search for Log file for date = Today’s Date -1 (yesterday)
+Scan File and see date time present on logs and Capture Log.Error around 7 pm
+if Found then It will pick error Context
+Make Call to Codex/ Claude Model to get detailed analysis and Root causes
+Will Drop Email to Admin.
+
+
+
+
+User Prompt
+“can you write one email and send all last 5 leaves from all of emp those report me.
+
+  1.  read sentence
+  2.  break down task
+  3.  Task 1 -> write email
+  4.  task 2 - send email
+  5.  Last 5 leaves from all emp
+  6.  Plan
+      Task 5 -first, task  2 - - combine a resuly for all data , 
+      task 3 - write email
+      task 4 - validate results
+      Task 5-  send email  
+  
+
+
+  
