@@ -1,0 +1,62 @@
+================================Jai Shree Ram=====================================
+
+
+
+==============================Session 1 - >  14 NOV,26=============================
+
+
+a. Course overview and RoadMap
+b. Basic of Geanai and ML
+c. OpenAI intergration with C#
+
+
+==============================Session  >  15 NOV,26=============================
+
+a. LLM Arch
+   tokens, self attention, position encoding
+   Billing , input token , output tokens
+   context window , context aware - LLM
+   Embeddings , opneai Tokenizer- play ground
+b. Curl commands, LLM integration with  openai AI.
+
+==============================Session  - >  21 NOV,26=============================
+ 
+Repeat
+
+a. LLM Arch
+   tokens, self attention, position encoding
+   Billing , input token , output tokens
+   context window , context aware - LLM
+   Embeddings , opneai Tokenizer- play ground
+   vector representation of vectors.
+b. Curl commands, LLM integration with  openai AI. Create secret
+
+
+==============================Session  - >  21 NOV,26=============================
+
+b. Openai SDK
+c. Problems with Manual Http client and fix it with sdk
+d. Google Gemini intergrations.
+d. Reasning models understanding
+e. Openai Chat both and conversations.[low level pending]
+
+==============================Session  - >  28 NOV,26=============================
+
+
+Structure Output
+Temperature/ Top_p
+==============================Session  - >  29 NOV,26=============================
+
+Invoice extractor using image
+Embeddings- RAG 
+
+
+
+
+
+
+
+
+   
+ 
+   

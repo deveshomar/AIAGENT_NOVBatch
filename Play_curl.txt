@@ -1,0 +1,37 @@
+echo %OPENAI_API_KEY%
+
+1. Embeddings
+
+curl https://api.openai.com/v1/embeddings -H "Content-Type: application/json" -H "Authorization: Bearer %OPENAI_API_KEY%" -d "{\"input\":\"Artificial Intelligence is transforming software development\",\"model\":\"text-embedding-3-small\"}"
+
+
+2.TEXT GENERATION
+
+curl https://api.openai.com/v1/chat/completions -H "Content-Type: application/json" -H "Authorization: Bearer %OPENAI_API_KEY%" -d "{\"model\":\"gpt-4.1-mini\",\"messages\":[{\"role\":\"user\",\"content\":\"Explain how Artificial Intelligence works in simple words.\"}]}"
+
+
+
+3. Temprature
+
+curl https://api.openai.com/v1/chat/completions ^
+  -H "Content-Type: application/json" ^
+  -H "Authorization: Bearer  %OPENAI_API_KEY%" ^
+  -d "{\"model\":\"gpt-4.1-mini\",\"temperature\":0.7,\"messages\":[{\"role\":\"user\",\"content\":\"Write a short story about a student.\"}]}"
+
+
+4. structure outpu
+
+curl https://api.openai.com/v1/chat/completions ^
+-H "Content-Type: application/json" ^
+-H "Authorization: Bearer %OPENAI_API_KEY%" ^
+-d "{\"model\":\"gpt-4.1-mini\",\"response_format\":{\"type\":\"json_object\"},\"messages\":[{\"role\":\"user\",\"content\":\"Return JSON with name, age and city for Rahul, age 25, living in Delhi.\"}]}"
+
+
+5. Max token, top _p
+
+
+curl https://api.openai.com/v1/chat/completions ^
+  -H "Content-Type: application/json" ^
+  -H "Authorization: Bearer %OPENAI_API_KEY%" ^
+  -d "{\"model\":\"gpt-4.1-mini\",\"temperature\":0.7,\"top_p\":0.9,\"max_completion_tokens\":50,\"messages\":[{\"role\":\"user\",\"content\":\"Write a short story about a student.\"}]}"
+
