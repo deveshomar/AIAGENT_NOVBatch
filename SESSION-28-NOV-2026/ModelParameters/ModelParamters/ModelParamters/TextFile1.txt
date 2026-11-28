@@ -1,0 +1,62 @@
+﻿
+Model parameters
+
+a. Temperature :Temperature changes the creativity of the response
+b. Top_p  : Top P – Controls the probability range
+   Top P is another way to control how the model selects the next token.
+c. max_tokens	
+
+
+Temperature 0.0 – 0.2
+Predictable
+
+The model generally produces more focused and consistent answers.
+Example prompt: "What is the capital of India?"
+Expected answer: New Delhi.
+
+
+Temperature 0.7 – 1.0
+More varied
+The model can generate more diverse and creative responses.
+Example prompt: "Write a creative story about India."
+Expected answer: More imaginative variations.
+
+
+
+Application	Suggested temperature
+Resume extraction				0.0–0.2
+RAG question answering			0.0–0.3
+SQL query generation			0.0–0.2
+Customer support chatbot		0.2–0.5
+General chatbot					0.5–0.8
+Story writing					0.8–1.2
+Creative content generation		1.0–1.5
+
+Temperature	Expected response style
+0.0	More focused and predictable
+0.2	Mostly consistent, less creative
+0.7	More variety and creativity
+1.2	More adventurous and imaginative
+1.8	Potentially very unusual or unpredictable
+
+====================================================
+
+Top P
+Top P controls how many probable next-token 
+candidates the model considers.
+
+0.1 – considers a very small group of the most probable tokens.
+0.5 – considers a broader group.
+0.9 – considers an even broader group.
+1.0 – considers the full probability distribution.
+
+"The weather today is..."
+
+Candidate	Probability
+Sunny		50%
+Pleasant	25%
+Cloudy		15%
+Wonderful	7%
+Strange		3%
+With Top P = 0.75, the candidate set could include Sunny and Pleasant (75% cumulative probability). 
+The model samples from the selected set.
