@@ -1,0 +1,79 @@
+﻿
+# ==============================
+# Visual Studio
+# ==============================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==============================
+# Build Output
+# ==============================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+
+# ==============================
+# NuGet
+# ==============================
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# ==============================
+# Visual Studio Cache
+# ==============================
+*.cache
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# ==============================
+# Secrets and Configuration
+# ==============================
+.env
+.env.*
+!.env.example
+
+# User-specific settings
+appsettings.Development.json
+secrets.json
+
+# ==============================
+# Test Results
+# ==============================
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Publish Output
+# ==============================
+publish/
