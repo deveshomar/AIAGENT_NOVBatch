@@ -42,7 +42,6 @@ e. Openai Chat both and conversations.[low level pending]
 
 ==============================Session  - >  28 NOV,26=============================
 
-
 Structure Output
 Temperature/ Top_p
 ==============================Session  - >  29 NOV,26=============================

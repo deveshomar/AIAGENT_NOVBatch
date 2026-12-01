@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatClientApp", "ChatClientApp\ChatClientApp.csproj", "{B09DADE4-D8FD-4104-A917-2D47C70BE32E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B09DADE4-D8FD-4104-A917-2D47C70BE32E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B09DADE4-D8FD-4104-A917-2D47C70BE32E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B09DADE4-D8FD-4104-A917-2D47C70BE32E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B09DADE4-D8FD-4104-A917-2D47C70BE32E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B8296F12-18C2-4AAC-94EE-BC2A10E27288}
+	EndGlobalSection
+EndGlobal
