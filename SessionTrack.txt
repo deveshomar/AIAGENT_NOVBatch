@@ -47,7 +47,12 @@ Temperature/ Top_p
 ==============================Session  - >  29 NOV,26=============================
 
 Invoice extractor using image
-Embeddings- RAG 
+Understanding different classes for openai0 ChatClient, response client, Chat message class- usermessage,assistance message, system message
+Websearch Tool
+File search tool (basic)
+
+
+
 
 
 
