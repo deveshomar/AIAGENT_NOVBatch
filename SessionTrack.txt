@@ -42,15 +42,36 @@ e. Openai Chat both and conversations.[low level pending]
 
 ==============================Session  - >  28 NOV,26=============================
 
-Structure Output
-Temperature/ Top_p
+a.Structure Output using LLM
+b. Temperature/ Top_p  Parameters for LLM quality
+
 ==============================Session  - >  29 NOV,26=============================
 
-Invoice extractor using image
-Understanding different classes for openai0 ChatClient, response client, Chat message class- usermessage,assistance message, system message
-Websearch Tool
-File search tool (basic)
+a.Invoice extractor using image
+b.Understanding different classes for openai0 ChatClient,
+c.response client, Chat message class- usermessage,assistance message, system message
+d.Websearch Tool
+e.File search tool (basic)
 
+==============================Session  - >  5 DEC,26=============================
+
+a.LLM Routers
+b.Choosing Right model,  flagship, nano, mini
+	Flagship - complex task
+        Nano-     - Easy task, writing email'
+        mini-  Chat bot, RAG
+ 
+c.OpenRouter, openreouter/auto -> automatic model routing.
+d.Switching between models providers
+e.Cached Tokens
+
+==============================Session  - >  6 DEC,26=============================
+
+a.Switching between models providers using Ichatclient
+b.AI Agent For Bug Analysis - Arch and code flow
+c.Memory and conversation 
+d.Memory and conversation with Conversation ID
+e.token and optimizaion techiques
 
 
 
