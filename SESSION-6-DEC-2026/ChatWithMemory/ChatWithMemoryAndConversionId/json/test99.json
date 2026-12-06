@@ -1,0 +1,20 @@
+[
+  {
+    "ConversationId": "test99",
+    "Role": "system",
+    "Content": "You are a helpful AI assistant.",
+    "CreatedDate": "2026-12-05T18:28:54.6197611-08:00"
+  },
+  {
+    "ConversationId": "test99",
+    "Role": "user",
+    "Content": "hello",
+    "CreatedDate": "2026-12-05T18:28:56.6744376-08:00"
+  },
+  {
+    "ConversationId": "test99",
+    "Role": "assistant",
+    "Content": "Hello! How can I help you today?",
+    "CreatedDate": "2026-12-05T18:28:58.7415192-08:00"
+  }
+]

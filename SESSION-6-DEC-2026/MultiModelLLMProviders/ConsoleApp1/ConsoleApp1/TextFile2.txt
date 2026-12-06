@@ -1,0 +1,64 @@
+﻿When conversation history becomes very long, sending the 
+entire history to the LLM on every request increases token 
+consumption, API cost,
+latency and context-window usage.
+
+====================================================================
+Approaches to manage long conversation history
+
+Approach 1: Sliding Window
+
+
+Keep only the latest N messages.
+
+System Message
+User 1       ❌ Removed
+AI 1         ❌ Removed
+User 2       ❌ Removed
+AI 2         ❌ Removed
+User 3       ✓ Keep
+AI 3         ✓ Keep
+User 4       ✓ Keep
+AI 4         ✓ Keep
+
+************************************************************
+
+Approach 2: Conversation Summarization
+
+
+Old History (100 messages)
+           |
+           v
+    Generate Summary
+           |
+           v
+┌─────────────────────────┐
+│ Conversation Summary   │
+│ Recent messages        │
+└─────────────────────────┘
+           |
+           v
+      Send to LLM
+
+*************************************************************
+
+
+ Approach 3: RAG-based Conversation Memory, SEMENTIC SEARCH
+
+ Old Conversation
+       |
+       v
+    Embeddings
+       |
+       v
+   Vector DB
+       |
+       v
+Retrieve Relevant Memories
+       |
+       v
+Current Question + Memories
+       |
+       v
+    IChatClient
+

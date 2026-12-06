@@ -1,0 +1,244 @@
+﻿IDbConnection (Common Abstraction)
+│
+├── SqlConnection :IDbConnection
+│   └── SQL Server
+│
+├── OracleConnection : IDbConnection
+│   └── Oracle Database
+│
+└── MySqlConnection : IDbConnection
+    └── MySQL Database
+
+The IChatClient interface from the Microsoft.Extensions.AI
+package offers a clean, unified way to integrate LLMs like OpenAI,
+Copilot, or Anthropic, Google Gemini, Amazon bedrok  into your application
+
+IChatClient (Common Abstraction)
+│
+├── OpenAI ChatClient
+│   └── OpenAI Models (GPT-4.1, GPT-5, etc.)
+│
+├── Gemini ChatClient
+│   └── Google Models (Gemini 2.5 Flash, etc.)
+│
+└── OllamaApiClient
+    └── Local Models (Phi-3, Llama, etc.)
+
+
+Major IChatClient Providers & Backends
+
+• OpenAI: Supported via Microsoft.Extensions.AI.OpenAI (AsIChatClient()) for Chat Completions and Responses APIs.
+• Azure OpenAI: Supported for Azure-hosted OpenAI deployments and endpoints.
+• Microsoft Foundry: Supported for models hosted through Microsoft Foundry projects and endpoints.
+• Anthropic: Supported for Claude models via Anthropic and supported hosted endpoints.
+• Google Gemini: Supported via the Gemini Developer API or Vertex AI.
+• Amazon Bedrock: Supported for AWS-managed foundation models.
+• Ollama: Supported for local open-source models (for example via OllamaSharp / OllamaApiClient).
+• GitHub Models / GitHub Copilot: Accessible through OpenAI-compatible / GitHub client adapters and AsIChatClient().
+• ONNX Runtime GenAI: Supported for local on-device models.
+
+https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/?pivots=programming-language-csharp
+
+
+IChatClient
+│
+├── ChatMessage
+│   ├── ChatRole.System
+│   ├── ChatRole.User
+│   ├── ChatRole.Assistant
+│   └── ChatRole.Tool
+│
+├── ChatOptions
+│   ├── ModelId
+│   ├── Temperature
+│   ├── TopP
+│   ├── MaxOutputTokens
+│   └── Tools
+│
+├── ChatResponse
+│   ├── Text
+│   ├── Messages
+│   └── Usage
+│
+├── Streaming
+│   └── ChatResponseUpdate
+│
+└── Middleware
+    └── ChatClientBuilder
+
+
+
+--------------------------------------------------------------------------
+{
+  "AI": {
+    "Provider": "OpenAI",
+    "ModelName": "gpt-4.1-mini",
+    "ApiKey": "sk-proj-eQsA",
+    "Endpoint": "https://api.openai.com/v1"
+  }
+}
+
+
+{
+  "AI": {
+    "Provider": "Gemini",
+    "ModelName": "gemini-2.5-flash",
+    "ApiKey": "AQ.-yw",
+    "Endpoint": "https://generativelanguage.googleapis.com/v1beta/openai/"
+  }
+}
+=========================================================================
+LLM does not know history and cannot store data
+
+SO we need to send History in each request, so that LLM 
+can understand the context of the conversation.
+
+We are sending message to LLM in the form of List<ChatMessage> messages,
+which contains all the history of the conversation.
+
+There are diffferent roles of messages, which are defined in ChatRole enum.
+Roles are:  USer, System, Assistant, Tool   
+User:  This is the message from user, which is sent to LLM for response.
+system:  This is the message from system, which is sent to LLM for response.    
+Assistant:  This is the message from LLM, which is sent to user as response.
+Tool:  This is the message from tool, which is sent to LLM for response.    
+
+
+
+
+
+=================History=====================================
+Message History
+│
+├── System Message
+├── User Message 1
+├── Assistant Response 1
+├── User Message 2
+├── Assistant Response 2
+├── User Message 3
+└── Assistant Response 3
+
+
+
+
+
+===========================First Turn
+System Message: You are a helpful C# programming teacher.
+User :  Hi
+Reponse: How i can help
+
+============================Second Turn
+System Message: You are a helpful C# programming teacher.
+User :  Hi
+Reponse: How i can help
+       +
+User : i have my brother he need to prepare for IAS can you suggest how he can plan
+Reponse :  your brother can plan like ........step1 step 2 step 3 step 4 step 5
+
+==============================ThridTurn
+System Message: You are a helpful C# programming teacher.
+User :  Hi
+Reponse: How i can help
+User : i have my brother he need to prepare for IAS can you suggest how he can plan
+Reponse :  your brother can plan like ........step1 step 2 step 3 step 4 step 5
+       + 
+User : now can you tell me similar option insted of preparing this 
+Repnse:  Correspondingle he can prepaer for PCS that also have same pattern
+
+=============================fourth Turn
+System Message: You are a helpful C# programming teacher.
+User :  Hi
+Reponse: How i can help
+User : i have my brother he need to prepare for IAS can you suggest how he can plan
+Reponse :  your brother can plan like ........step1 step 2 step 3 step 4 step 5
+       + 
+User : now can you tell me similar option insted of preparing this 
+Repnse:  Correspondingle he can prepaer for PCS that also have same pattern
+
+===========================fifth
+System Message: You are a helpful C# programming teacher.
+User :  Hi
+Reponse: How i can help
+User : i have my brother he need to prepare for IAS can you suggest how he can plan
+Reponse :  your brother can plan like ........step1 step 2 step 3 step 4 step 5
+       + 
+User : now can you tell me similar option insted of preparing this 
+Repnse:  Correspondingle he can prepaer for PCS that also have same pattern
+
+User :  ABCD........................
+Response : PQRS...................
+
+==========================sixth
+
+System Message: You are a helpful C# programming teacher.
+User :  Hi
+Reponse: How i can help
+User : i have my brother he need to prepare for IAS can you suggest how he can plan
+Reponse :  your brother can plan like ........step1 step 2 step 3 step 4 step 5
+       + 
+User : now can you tell me similar option insted of preparing this 
+Repnse:  Correspondingle he can prepaer for PCS that also have same pattern
+
+User :  ABCD........................
+Response : PQRS...................
+
++  
+
+User :  ca  you give me code
+Response : yes sure
+
+
+
+
+
+
+==========================================
+Turn 1-  100 tokenes   Output : 100 TOKENS 
+Turn 2-  200 tokenes - HISTORY  + OUTPUT : 200 TOKENS + INPUT 100 TOKENS = 300 TOKENS
+Turn 3 - 600 tokens
+
+
+tURN 100  -> 10 kTOJENS
+
+DAY 2
+tURN 100  -> 10 k-> SENDING TO LLM AND ASKING FOR RESPONSE  -> 1 K TOKENS
+
+tURN 2  1 K TOKENS IN HISTRY
+
+ 
+
+
+
+
+
+
+
+
+using Microsoft.Extensions.AI;
+
+// Configure conversation
+List<ChatMessage> messages = new()
+{
+    new(ChatRole.System,
+        "You are a helpful C# tutor."),
+
+    new(ChatRole.User,
+        "Explain dependency injection.")
+};
+
+// Configure model options
+ChatOptions options = new()
+{
+    Temperature = 0.7f,
+    MaxOutputTokens = 500
+};
+
+// Get response
+ChatResponse response =
+    await chatClient.GetResponseAsync(messages, options);
+
+// Display response
+Console.WriteLine(response.Text);
+
+// Token usage
+Console.WriteLine(response.Usage);
