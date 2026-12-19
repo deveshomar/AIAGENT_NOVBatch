@@ -58,8 +58,8 @@ e.File search tool (basic)
 a.LLM Routers
 b.Choosing Right model,  flagship, nano, mini
 	Flagship - complex task
-        Nano-     - Easy task, writing email'
-        mini-  Chat bot, RAG
+        Nano-     - Easy task, writing email', summary, classification
+        mini-  Chat bot, RAG, 
  
 c.OpenRouter, openreouter/auto -> automatic model routing.
 d.Switching between models providers
@@ -71,8 +71,18 @@ a.Switching between models providers using Ichatclient
 b.AI Agent For Bug Analysis - Arch and code flow
 c.Memory and conversation 
 d.Memory and conversation with Conversation ID
-e.token and optimizaion techiques
+e.token and optimizaion techiques- [pending]
 
+==============================Session  - >  12 DEC,26=============================
+==============================Session  - >  13 DEC,26=============================
+No Classes
+
+==============================Session  - >  18 DEC,26=============================
+
+a. Prompt Engg
+b. Tool Calling, calling to C# functions, API's
+c. Some Emp assistance exmaples
+ 
 
 
 

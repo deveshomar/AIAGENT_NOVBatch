@@ -1,0 +1,52 @@
+=================FLOW Tool CALLING=====================================
+
+
+
+a. Define aLL Tools Like getSalary, getleavedetails, gettaxdetails () etc
+b. Define code logic for all bove methods
+
+   
+ Class 
+   getSalary(empid )
+   {
+     DB call or API CALL
+     SQ SB call
+     MongoSB call
+     Azure storage call etc
+   }
+
+ ...
+
+
+c.  create list of tools 
+d.  Create nice prompt
+    you are AI Assistance, answer user qury 
+    these r tools 
+     Tool list
+
+    Rules
+
+
+e. Getting Response
+
+    parsing reponse
+    
+    if(Tool call ! null)
+       make db call
+
+       if(function='gesalary') {}  
+       if(function='geleavebalance') {} 
+
+
+
+
+
+   please share my slaary details and leave balance
+
+
+   getsalary()   4
+   getleave()    4
+
+   8 sec
+
+   4.3 sec

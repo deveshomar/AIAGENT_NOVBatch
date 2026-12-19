@@ -1,0 +1,40 @@
+{
+  "employees": [
+    {
+      "employeeId": 123,
+      "name": "Rahul Sharma",
+      "department": "IT",
+      "designation": "Software Engineer",
+      "email": "rahul@company.com",
+      "salary": 75000,
+      "leaveBalance": 12
+    },
+    {
+      "employeeId": 124,
+      "name": "Priya Verma",
+      "department": "HR",
+      "designation": "HR Manager",
+      "email": "priya@company.com",
+      "salary": 85000,
+      "leaveBalance": 15
+    },
+    {
+      "employeeId": 125,
+      "name": "Amit Kumar",
+      "department": "Finance",
+      "designation": "Accountant",
+      "email": "amit@company.com",
+      "salary": 65000,
+      "leaveBalance": 8
+    },
+    {
+      "employeeId": 126,
+      "name": "Sneha Gupta",
+      "department": "IT",
+      "designation": "Technical Lead",
+      "email": "sneha@company.com",
+      "salary": 120000,
+      "leaveBalance": 18
+    }
+  ]
+}

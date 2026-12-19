@@ -1,0 +1,103 @@
+﻿
+
+TOOL CALLING
+
+Web search - > When Answer is not present to LLM and if 
+               Web search is enable then we can do Web search
+
+DB CALL/API Calls - We can take LLM brain to decide which DB/C#function/API to CALL
+                    Make a note - LLM never make DB call, it tell which db/tool to call
+
+
+Fundamental of AI Agent
+
+We use LLM as brain, we ask LLM to provide which function to call
+LLM does not have capablity to call DB
+Framework call DB only.
+
+
+We send Tools to LLM
+ASK LLM based on user query tell me whcih function to call
+
+Steps
+a. Install packages
+b. get a keys
+c. Define tools or capability
+d. Attach tools to Chat object
+e. Sending Tools to LLM 
+f. GET JSON Response and get tool name
+
+
+EACH Function converted into JSON
+
+{
+  "type": "function",
+  "function": {
+    "name": "GetLeaveBalance",
+    "description": "Get the leave balance of an employee",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "employeeId": {
+          "type": "integer",
+          "description": "Employee ID"
+        }
+      },
+      "required": ["employeeId"]
+    }
+  }
+}
+
+
+Attch Tools 
+
+Tools = GetTools();
+
+var options = new ChatOptions
+{
+    Tools = tools
+};
+
+
+
+Sending Tools
+
+var response = await chatClient.GetResponseAsync(
+    query,
+    options
+);
+
+
+LLM Returns like 
+tool [
+  "name": "GetLeaveBalance",
+  "arguments": {
+    "employeeId": 101
+  }
+]
+
+
+Finish reason
+
+Finish reason	Meaning
+stop	        Model completed its response normally
+tool_calls	    Model wants the application to execute a tool
+length	Output  reached the token limit
+content_filter	Output was blocked by a content filter
+
+
+if (completion.FinishReason == ChatFinishReason.ToolCalls)
+{
+    Console.WriteLine("LLM requested tool execution");
+}
+
+
+
+
+
+
+
+
+
+
+
