@@ -77,16 +77,23 @@ e.token and optimizaion techiques- [pending]
 ==============================Session  - >  13 DEC,26=============================
 No Classes
 
-==============================Session  - >  18 DEC,26=============================
+==============================Session  - >  19 DEC,26=============================
 
-a. Prompt Engg
+a. Prompt Engg   , few shot example, zero shot, relection prompt etc
 b. Tool Calling, calling to C# functions, API's
 c. Some Emp assistance exmaples
- 
+d. Debug Tool calling  - > Finish reason = Tool call Value =3 -> LLM does not answer, you need to process for anser
+                       - > Finish reason = STOP value =0   no further processing need, llm give answer.
+                       ->  Tool array -> we are getting tools to call in tool array in RAW json
 
+  
 
+==============================Session  - >  20 DEC,26=============================
 
-
+a. Multi agent App ->  Sending lot of data / tool will cause problems so, divide all tools into multiple agents 
+b. Super visior agent  -> responsible for selecting which agent to call, this agent will return json which agent to call
+c. Agent Router   -> Routing Class for loading and calling different Agent.
+d. Understanding token usage for each call-> we did logging to understand how much token getting consume.
 
 
 
