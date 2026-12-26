@@ -1,0 +1,19 @@
+﻿What Agent Have
+
+Agent 
+
+     IchatClient - For LLM calls
+     Prompt -      instructions
+     Tools  -      Aviablabe tools like GetLeaveDetails(empid)
+     Response -    LLM Response
+     
+     Memory -      Maintain history
+
+
+     Generic Agent
+         Dependency Injecttion- Chatclient
+         Tools as parameters
+         response
+         prompt as paramters
+
+      

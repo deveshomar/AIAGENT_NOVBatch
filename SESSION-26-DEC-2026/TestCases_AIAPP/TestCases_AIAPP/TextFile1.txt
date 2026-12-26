@@ -1,0 +1,15 @@
+﻿Testing AI Agents
+
+
+GetLeaveDetails() 
+
+User 
+1. can you please share my leave details  -> GetLeaveDetails() 
+2. please give my leave details   ->         GetLeaveDetails()  
+3. i need to see how many leaves i have 
+4. i want to see my remaining leves details please share
+5. please share my details    ->   Null 
+
+dataset - >  set of all query
+             expected tools 
+             actual tools  

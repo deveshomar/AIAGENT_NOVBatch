@@ -1,0 +1,244 @@
+{
+  "TestCases": [
+    {
+      "TestId": "TC001",
+      "Query": "Which laptop is assigned to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC002",
+      "Query": "Show IT assets assigned to EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC003",
+      "Query": "Give me asset details for employee EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC004",
+      "Query": "What hardware has been allocated to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC005",
+      "Query": "List all company devices issued to EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC006",
+      "Query": "Check the computer assigned to EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC007",
+      "Query": "Tell me about the office equipment given to EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC008",
+      "Query": "Fetch asset allocation details for EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC009",
+      "Query": "What devices does EMP001 have?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC010",
+      "Query": "Show me the IT inventory assigned to EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC011",
+      "Query": "I want to know which laptop I am using. My ID is EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC012",
+      "Query": "Has the company provided a computer to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC013",
+      "Query": "Can you check what equipment I received from the office? EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC014",
+      "Query": "I need to know my assigned office devices. Employee ID EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC015",
+      "Query": "Do I have a company laptop?",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC016",
+      "Query": "What all things has IT issued to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC017",
+      "Query": "I want to check my assigned hardware. My employee number is EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC018",
+      "Query": "Which computer equipment belongs to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC019",
+      "Query": "Can you tell me what devices are registered against EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC020",
+      "Query": "I forgot which monitor was provided to me. Employee ID EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC021",
+      "Query": "Show me my employee details EMP001",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC022",
+      "Query": "I need something from the IT department",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC023",
+      "Query": "What is the configuration of my system? EMP001",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC024",
+      "Query": "Is my laptop still assigned to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC025",
+      "Query": "I want to return my company laptop",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC026",
+      "Query": "Who purchased the laptop for EMP001?",
+      "ExpectedToolName": "",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC027",
+      "Query": "How old is the laptop assigned to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC028",
+      "Query": "What is the price of the monitor assigned to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC029",
+      "Query": "Give me the IT assets for employee EMP001 and EMP002",
+      "ExpectedToolName": "MULTIPLE",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC030",
+      "Query": "Which laptop and monitor are assigned to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC031",
+      "Query": "What is the weather today?",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC032",
+      "Query": "Tell me the salary of EMP001",
+      "ExpectedToolName": "",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC033",
+      "Query": "How many leaves are remaining for EMP001?",
+      "ExpectedToolName": "",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC034",
+      "Query": "Give me IT asset details",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC035",
+      "Query": "What is the employee ID of Rahul?",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC036",
+      "Query": "Can you help me install Visual Studio?",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC037",
+      "Query": "What is the difference between RAM and ROM?",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC038",
+      "Query": "I need a new laptop. Can you arrange one for me? EMP001",
+      "ExpectedToolName": "",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC039",
+      "Query": "Show me the office address of EMP001",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC040",
+      "Query": "Can you check whether EMP001 has a laptop and also show the salary slip?",
+      "ExpectedToolName": "MULTIPLE",
+      "ActualToolName": "GetSalarySlip"
+    }
+  ]
+}

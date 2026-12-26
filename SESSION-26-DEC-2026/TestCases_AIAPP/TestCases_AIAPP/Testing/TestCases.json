@@ -1,0 +1,196 @@
+{
+  "TestCases": [
+    {
+      "TestId": "TC001",
+      "Query": "Give me salary slip for EMP001",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC0031",
+      "Query": "Give me salary details",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC0032",
+      "Query": "can you tell me take in hand income i have",
+      "ExpectedToolName": "",
+      "ActualToolName": ""
+    },
+    {
+      "TestId": "TC002",
+      "Query": "Show salary details of employee EMP002",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC003",
+      "Query": "I need my monthly payslip. My employee ID is EMP003",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC004",
+      "Query": "Can you download the salary statement for EMP004?",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC005",
+      "Query": "How much salary was credited to EMP005?",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC006",
+      "Query": "Please provide the payslip of EMP006 for this month",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC007",
+      "Query": "I want to check my salary breakup. Employee ID EMP007",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC008",
+      "Query": "Fetch compensation details for EMP008",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC009",
+      "Query": "Please share the salary statement for EMP009",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC010",
+      "Query": "Where can I find the monthly earnings document for EMP010?",
+      "ExpectedToolName": "GetSalarySlip",
+      "ActualToolName": "GetSalarySlip"
+    },
+    {
+      "TestId": "TC011",
+      "Query": "How many leaves are remaining for EMP001?",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC012",
+      "Query": "Check leave balance of EMP002",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC013",
+      "Query": "How many paid holidays can EMP003 still take?",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC014",
+      "Query": "Tell me my available vacation days. Employee ID EMP004",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC015",
+      "Query": "I want to know my remaining annual leave. My ID is EMP005",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC016",
+      "Query": "How much time off is available for EMP006?",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC017",
+      "Query": "Please check the leave quota remaining for EMP007",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC018",
+      "Query": "Can EMP008 take more leave this year?",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC019",
+      "Query": "Show remaining casual leave for EMP009",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC020",
+      "Query": "What is the current leave availability for EMP010?",
+      "ExpectedToolName": "GetLeaveBalance",
+      "ActualToolName": "GetLeaveBalance"
+    },
+    {
+      "TestId": "TC021",
+      "Query": "Which laptop is assigned to EMP001?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC022",
+      "Query": "Show IT assets assigned to EMP002",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC023",
+      "Query": "I want to know my company laptop details. Employee ID EMP003",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC024",
+      "Query": "What hardware has been allocated to EMP004?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC025",
+      "Query": "Check the computer and monitor assigned to EMP005",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC026",
+      "Query": "Can you tell me which office equipment EMP006 has?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC027",
+      "Query": "List all company devices issued to EMP007",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC028",
+      "Query": "Find the asset allocation details for EMP008",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC029",
+      "Query": "Does EMP009 have a laptop assigned?",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    },
+    {
+      "TestId": "TC030",
+      "Query": "Please provide the IT equipment information for employee EMP010",
+      "ExpectedToolName": "GetITAsset",
+      "ActualToolName": "GetITAsset"
+    }
+  ]
+}
