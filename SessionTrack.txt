@@ -1,8 +1,8 @@
-================================Jai Shree Ram=====================================
+================================Jai Shree Ram==================================================================
 
 
 
-==============================Session 1 - >  14 NOV,26=============================
+==============================Session 1 - >  14 NOV,26==========================================================
 
 
 a. Course overview and RoadMap
@@ -10,7 +10,7 @@ b. Basic of Geanai and ML
 c. OpenAI intergration with C#
 
 
-==============================Session  >  15 NOV,26=============================
+==============================Session  >  15 NOV,26==========================================================
 
 a. LLM Arch
    tokens, self attention, position encoding
@@ -19,7 +19,7 @@ a. LLM Arch
    Embeddings , opneai Tokenizer- play ground
 b. Curl commands, LLM integration with  openai AI.
 
-==============================Session  - >  21 NOV,26=============================
+==============================Session  - >  21 NOV,26==========================================================
  
 Repeat
 
@@ -32,7 +32,7 @@ a. LLM Arch
 b. Curl commands, LLM integration with  openai AI. Create secret
 
 
-==============================Session  - >  21 NOV,26=============================
+==============================Session  - >  21 NOV,26==========================================================
 
 b. Openai SDK
 c. Problems with Manual Http client and fix it with sdk
@@ -40,12 +40,12 @@ d. Google Gemini intergrations.
 d. Reasning models understanding
 e. Openai Chat both and conversations.[low level pending]
 
-==============================Session  - >  28 NOV,26=============================
+==============================Session  - >  28 NOV,26==========================================================
 
 a.Structure Output using LLM
 b. Temperature/ Top_p  Parameters for LLM quality
 
-==============================Session  - >  29 NOV,26=============================
+==============================Session  - >  29 NOV,26==========================================================
 
 a.Invoice extractor using image
 b.Understanding different classes for openai0 ChatClient,
@@ -53,7 +53,7 @@ c.response client, Chat message class- usermessage,assistance message, system me
 d.Websearch Tool
 e.File search tool (basic)
 
-==============================Session  - >  5 DEC,26=============================
+==============================Session  - >  5 DEC,26==========================================================
 
 a.LLM Routers
 b.Choosing Right model,  flagship, nano, mini
@@ -65,7 +65,7 @@ c.OpenRouter, openreouter/auto -> automatic model routing.
 d.Switching between models providers
 e.Cached Tokens
 
-==============================Session  - >  6 DEC,26=============================
+==============================Session  - >  6 DEC,26==========================================================
 
 a.Switching between models providers using Ichatclient
 b.AI Agent For Bug Analysis - Arch and code flow
@@ -73,11 +73,11 @@ c.Memory and conversation
 d.Memory and conversation with Conversation ID
 e.token and optimizaion techiques- [pending]
 
-==============================Session  - >  12 DEC,26=============================
-==============================Session  - >  13 DEC,26=============================
+==============================Session  - >  12 DEC,26==========================================================
+==============================Session  - >  13 DEC,26==========================================================
 No Classes
 
-==============================Session  - >  19 DEC,26=============================
+==============================Session  - >  19 DEC,26==========================================================
 
 a. Prompt Engg   , few shot example, zero shot, relection prompt etc
 b. Tool Calling, calling to C# functions, API's
@@ -88,7 +88,7 @@ d. Debug Tool calling  - > Finish reason = Tool call Value =3 -> LLM does not an
 
   
 
-==============================Session  - >  20 DEC,26=============================
+==============================Session  - >  20 DEC,26==========================================================
 
 a. Multi agent App ->  Sending lot of data / tool will cause problems so, divide all tools into multiple agents 
 b. Super visior agent  -> responsible for selecting which agent to call, this agent will return json which agent to call
@@ -96,6 +96,28 @@ c. Agent Router   -> Routing Class for loading and calling different Agent.
 d. Understanding token usage for each call-> we did logging to understand how much token getting consume.
 
 
+==============================Session  - >  26 DEC,26==========================================================
+
+a.  Agent as tool           -> Passing agent as tool to supervisior. no manual code for switch between agents
+b.  System design           -> Generic agent  - created generic class for AI agent have all things in paramters like tools, prompt, Ichatclient
+c.  Testing AI Agents       -> created Golden data set for testing AI agents. Created Test.JSON
+d.  Sequentical Agent Calls- > We already done this as created multi agent app
+
+==============================Session  - >  27 DEC,26==========================================================
+A.  Human in Loop Pattern  -> For critical write Operations we should involve humans for approval, Where ever we jave critical write operation must use this.
+                              geteleavedetails, getsalaryslip() are read operations
+                              applyleave() write operations -> need approval for finish operations
+   
+B.  Role based agents       -> Every tools is not for everyone, we should provide access on tools based on roles.
+
+C.  Critic Design Pattern
+D.  Self improving design pattern
+F.  Agel Loops
+G.  Agent Group Chat
+H.  Sementic Kernal , MAF
+
+
+ 
 
 
 
